@@ -2,6 +2,7 @@
 ---------------------------------
 
 GCC 3.0 이상부터 추가된 macro
+
 #define likely(x)   __builtin_expect(!!(x), 1)
 #define unlikely(x) __builtin_expect(!!(x), 0)
 
